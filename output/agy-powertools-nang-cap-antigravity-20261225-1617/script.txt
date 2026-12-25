@@ -1,0 +1,11 @@
+Dùng Antigravity mà thiếu tiếng Việt và thống kê token thì cài ngay công cụ này! Dự án mã nguồn mở Agy Powertools đã vượt hơn bảy nghìn bốn trăm sao trên GitHub.
+
+Plugin này hỗ trợ mười ba ngôn ngữ giao diện gồm tiếng Việt mà vẫn giữ nguyên nội dung chat và code. Ngay cạnh ô nhập là vòng ngữ cảnh, tốc độ phản hồi, tỷ lệ trúng cache và hạn mức năm giờ kèm tuần.
+
+Thay vì đổi tài khoản thủ công hay bật mạng riêng ảo toàn máy, Agy Powertools cho chuyển nhiều tài khoản Google cục bộ, tự nhảy khi cạn hạn mức và đi qua proxy riêng cực gọn.
+
+Công cụ còn hỗ trợ phân nhánh hội thoại, sửa tin nhắn tại chỗ, tìm kiếm toàn văn, xem trước tệp Office ngoại tuyến và gọi thêm Codex hay Claude Code qua máy chủ em xi pi.
+
+Dự án miễn phí theo giấy phép mở, chạy chế độ chỉ đọc nên không chạm tệp gốc Antigravity. Chạy mượt trên Windows, macOS, Linux và chỉ cần gửi link cho chính ây ai tự cài đặt!
+
+Theo dõi Minh ai ti để xem bản tin mới mỗi ngày.
