@@ -47,10 +47,17 @@ Single argument: a news article URL (starts with `http://` or `https://`) OR a p
 Following the schema in `docs/superpowers/specs/2026-04-29-auto-news-video-design.md` Section 4. Key rules:
 
 **Script content (Vietnamese):**
-- Total voiceText: ~150–200 words → ~55–65s spoken at speed 1.0
+- Total voiceText: ~150–200 words → ~45–55s spoken at Edge TTS rate `+30%`
 - Number of scenes: **5–8** (1 hook + 3–6 body + 1 outro)
 - Each scene voiceText is 1-3 short sentences, văn nói (spoken style, not formal)
 - No emoji, no markdown in voiceText
+
+**Voice / TTS defaults:**
+- Provider: `edge-tts`
+- Voice: `vi-VN-NamMinhNeural` (Giọng Nam)
+- Rate: `+30%` (`EDGE_TTS_RATE=+30%`)
+- In `script.json`: `"voice": { "provider": "edge-tts", "voiceId": "${VIETNAMESE_VOICEID}", "speed": 1.0 }`
+- If Node `edge-tts-universal` silently exits or fails (e.g., WebSocket 403/1006), fall back to Python `edge-tts --voice vi-VN-NamMinhNeural --rate=+30%` with retry to generate `voice/scene-<id>.mp3` — the pipeline automatically reuses existing scene MP3s.
 
 ### ⚠️ CRITICAL: Vietnamese TTS Phonetic Rules
 
@@ -175,10 +182,10 @@ Use the `write_to_file` tool to write the validated JSON to `<outputDir>/script.
 
 ### Step 7: Run the pipeline
 
-Use `run_command` to run:
+Use `run_command` to run (with default male Edge TTS voice at `+30%` speed):
 
 ```bash
-npm run pipeline -- <outputDir>/script.json
+TTS_PROVIDER=edge-tts EDGE_TTS_VOICE=vi-VN-NamMinhNeural EDGE_TTS_RATE=+30% npm run pipeline -- <outputDir>/script.json
 ```
 
 If exit code != 0:
