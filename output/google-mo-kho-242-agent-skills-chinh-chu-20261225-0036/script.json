@@ -1,0 +1,98 @@
+{
+  "version": "1.0",
+  "metadata": {
+    "title": "Google mở kho 242 Agent Skills chính chủ",
+    "source": {
+      "url": "https://github.com/google/skills",
+      "domain": "github.com",
+      "image": "https://opengraph.githubassets.com/959c7d953b6088795e12038ad9bb0cee3406ce232b09fa660a85c799317d3d8e/google/skills"
+    },
+    "channel": "MinhIT"
+  },
+  "voice": {
+    "provider": "edge-tts",
+    "voiceId": "${VIETNAMESE_VOICEID}",
+    "speed": 1.0
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "voiceText": "Google vừa âm thầm tung kho kỹ năng ây ai chính chủ trên GitHub, hút hơn hai mươi bảy nghìn sao!",
+      "templateData": {
+        "template": "hook",
+        "headline": "Google Agent Skills",
+        "subhead": "27.3K sao trên GitHub!",
+        "bgSrc": "$source.image",
+        "kenBurns": "zoom-in"
+      }
+    },
+    {
+      "id": "body-1",
+      "type": "body",
+      "voiceText": "Kho này gom tới hai trăm bốn mươi hai kỹ năng chuyên sâu cho trợ lý ây ai. Từ Google Cloud, Gemini, Genkit đến BigQuery, Firebase và Google Ads, mọi quy trình chuẩn hãng đều có sẵn.",
+      "templateData": {
+        "template": "stat-hero",
+        "value": "242",
+        "label": "Agent Skills chính chủ",
+        "context": "Cloud · Gemini · BigQuery · Firebase"
+      }
+    },
+    {
+      "id": "body-2",
+      "type": "body",
+      "voiceText": "Trước đây, muốn nhờ ây ai cấu hình hạ tầng hay sửa lỗi, bạn phải tự nạp hàng trăm trang tài liệu. Giờ chỉ cần một dòng lệnh, trợ lý lập trình sẽ làm đúng chuẩn kỹ sư Google.",
+      "templateData": {
+        "template": "comparison",
+        "left": {
+          "label": "Tự tra Docs",
+          "value": "Hàng giờ",
+          "color": "cyan"
+        },
+        "right": {
+          "label": "Google Skills",
+          "value": "1 dòng lệnh",
+          "color": "purple",
+          "winner": true
+        }
+      }
+    },
+    {
+      "id": "body-3",
+      "type": "body",
+      "voiceText": "Bộ kỹ năng này chạy mượt trên Claude Code, Codex lẫn Antigravity. Kho còn tích hợp sẵn plugin kèm máy chủ em xi pi, cho phép chọn cài từng kỹ năng và cập nhật tự động.",
+      "templateData": {
+        "template": "feature-list",
+        "title": "Hỗ trợ đa nền tảng",
+        "bullets": [
+          "Chạy trên Claude Code, Codex, Antigravity",
+          "Kèm gói Plugin + MCP Server chính chủ",
+          "Cài nhanh: npx skills add google/skills",
+          "Cập nhật 1 lệnh với npx skills update"
+        ],
+        "icon": "spark"
+      }
+    },
+    {
+      "id": "body-4",
+      "type": "body",
+      "voiceText": "Toàn bộ dự án miễn phí hoàn toàn theo giấy phép Apache hai chấm không, đã đạt hơn hai nghìn hai trăm lượt nhân bản. Dân lập trình nên lưu ngay!",
+      "templateData": {
+        "template": "callout",
+        "tag": "MÃ NGUỒN MỞ",
+        "statement": "Miễn phí 100% (Apache 2.0) — hơn 2.2K forks từ cộng đồng dev."
+      }
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "voiceText": "Theo dõi Minh ai ti để xem bản tin mới mỗi ngày.",
+      "templateData": {
+        "template": "outro",
+        "ctaTop": "Xem bản tin mới mỗi ngày",
+        "channelName": "MinhIT",
+        "source": "github.com"
+      }
+    }
+  ]
+}
