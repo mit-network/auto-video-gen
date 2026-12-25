@@ -1,0 +1,98 @@
+{
+  "version": "1.0",
+  "metadata": {
+    "title": "Agy Powertools: Nâng cấp Antigravity 2.0",
+    "source": {
+      "url": "https://github.com/mit-network/agy-powertools/blob/main/docs/README_VI.md",
+      "domain": "github.com",
+      "image": "https://raw.githubusercontent.com/mit-network/agy-powertools/main/docs/images/hero-workspace.png"
+    },
+    "channel": "MinhIT"
+  },
+  "voice": {
+    "provider": "edge-tts",
+    "voiceId": "${VIETNAMESE_VOICEID}",
+    "speed": 1.0
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "voiceText": "Dùng Antigravity mà thiếu tiếng Việt và thống kê token thì cài ngay công cụ này! Dự án mã nguồn mở Agy Powertools đã vượt hơn bảy nghìn bốn trăm sao trên GitHub.",
+      "templateData": {
+        "template": "hook",
+        "headline": "Agy Powertools",
+        "subhead": "Nâng cấp Antigravity — 7.4K sao!",
+        "bgSrc": "$source.image",
+        "kenBurns": "zoom-in"
+      }
+    },
+    {
+      "id": "body-1",
+      "type": "body",
+      "voiceText": "Plugin này hỗ trợ mười ba ngôn ngữ giao diện gồm tiếng Việt mà vẫn giữ nguyên nội dung chat và code. Ngay cạnh ô nhập là vòng ngữ cảnh, tốc độ phản hồi, tỷ lệ trúng cache và hạn mức năm giờ kèm tuần.",
+      "templateData": {
+        "template": "stat-hero",
+        "value": "13 ngôn ngữ",
+        "label": "Giao diện tiếng Việt & đo ngữ cảnh",
+        "context": "Token · Cache · Hạn mức 5h & Tuần"
+      }
+    },
+    {
+      "id": "body-2",
+      "type": "body",
+      "voiceText": "Thay vì đổi tài khoản thủ công hay bật mạng riêng ảo toàn máy, Agy Powertools cho chuyển nhiều tài khoản Google cục bộ, tự nhảy khi cạn hạn mức và đi qua proxy riêng cực gọn.",
+      "templateData": {
+        "template": "comparison",
+        "left": {
+          "label": "Antigravity gốc",
+          "value": "Đổi tay, ít số liệu",
+          "color": "cyan"
+        },
+        "right": {
+          "label": "Agy Powertools",
+          "value": "Tự chuyển & Proxy",
+          "color": "purple",
+          "winner": true
+        }
+      }
+    },
+    {
+      "id": "body-3",
+      "type": "body",
+      "voiceText": "Công cụ còn hỗ trợ phân nhánh hội thoại, sửa tin nhắn tại chỗ, tìm kiếm toàn văn, xem trước tệp Office ngoại tuyến và gọi thêm Codex hay Claude Code qua máy chủ em xi pi.",
+      "templateData": {
+        "template": "feature-list",
+        "title": "Tính năng nâng cấp cực mạnh",
+        "bullets": [
+          "Phân nhánh chat, sửa tại chỗ & xuất Markdown",
+          "Tìm kiếm toàn văn, xem trước Office & HTML",
+          "Gọi subagent Codex & Claude Code qua MCP",
+          "Đồng bộ đa thiết bị, hỗ trợ SSH & WSL2"
+        ],
+        "icon": "spark"
+      }
+    },
+    {
+      "id": "body-4",
+      "type": "body",
+      "voiceText": "Dự án miễn phí theo giấy phép mở, chạy chế độ chỉ đọc nên không chạm tệp gốc Antigravity. Chạy mượt trên Windows, macOS, Linux và chỉ cần gửi link cho chính ây ai tự cài đặt!",
+      "templateData": {
+        "template": "callout",
+        "tag": "MÃ NGUỒN MỞ",
+        "statement": "Miễn phí 100% (MIT) — chỉ đọc an toàn, hỗ trợ Windows, macOS, Linux & WSL2."
+      }
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "voiceText": "Theo dõi Minh ai ti để xem bản tin mới mỗi ngày.",
+      "templateData": {
+        "template": "outro",
+        "ctaTop": "Xem bản tin mới mỗi ngày",
+        "channelName": "MinhIT",
+        "source": "github.com"
+      }
+    }
+  ]
+}
