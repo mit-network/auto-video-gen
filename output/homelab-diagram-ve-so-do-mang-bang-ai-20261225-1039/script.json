@@ -1,0 +1,98 @@
+{
+  "version": "1.0",
+  "metadata": {
+    "title": "Homelab Diagram: Vẽ sơ đồ mạng bằng AI",
+    "source": {
+      "url": "https://github.com/mit-network/homelab-diagram",
+      "domain": "github.com",
+      "image": "https://opengraph.githubassets.com/ce362183e6c4e73fc4016cfcb695a873cefefc9afc8fe6561e0ee91d0fa839d8/mit-network/homelab-diagram"
+    },
+    "channel": "MinhIT"
+  },
+  "voice": {
+    "provider": "edge-tts",
+    "voiceId": "${VIETNAMESE_VOICEID}",
+    "speed": 1.0
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "voiceText": "Vẽ sơ đồ mạng homelab giờ không cần kéo tay từng sợi dây nữa! Dự án mã nguồn mở này đã hút hơn ba nghìn tám trăm sao trên GitHub.",
+      "templateData": {
+        "template": "hook",
+        "headline": "Homelab Diagram",
+        "subhead": "Vẽ sơ đồ mạng bằng AI — 3.8K sao!",
+        "bgSrc": "$source.image",
+        "kenBurns": "zoom-in"
+      }
+    },
+    {
+      "id": "body-1",
+      "type": "body",
+      "voiceText": "Khác với mấy công cụ vẽ hộp và mũi tên thông thường, Homelab Diagram hiểu từng cổng switch, mạng vi len, máy ảo Proxmox và container. Cứ nối cổng là dây cáp tự định tuyến theo tốc độ mạng.",
+      "templateData": {
+        "template": "comparison",
+        "left": {
+          "label": "Vẽ thủ công",
+          "value": "Chỉnh từng dây",
+          "color": "cyan"
+        },
+        "right": {
+          "label": "Homelab Diagram",
+          "value": "Hiểu VLAN & Port",
+          "color": "purple",
+          "winner": true
+        }
+      }
+    },
+    {
+      "id": "body-2",
+      "type": "body",
+      "voiceText": "Điểm ăn tiền nhất là kết nối trực tiếp với Claude Code qua máy chủ em xi pi. Bạn chỉ cần mô tả hệ thống, ây ai sẽ tự thêm thiết bị và đi dây ngay trên trình duyệt, sai thì hoàn tác một chạm.",
+      "templateData": {
+        "template": "feature-list",
+        "title": "3 cách dựng sơ đồ cực nhanh",
+        "bullets": [
+          "Kéo thả switch, VLAN, Proxmox VM tự đi dây",
+          "Kết nối AI qua MCP (Claude Code & Desktop)",
+          "Import CSV, JSON, YAML & báo trùng IP",
+          "Chạy trên trình duyệt, Docker hoặc desktop"
+        ],
+        "icon": "spark"
+      }
+    },
+    {
+      "id": "body-3",
+      "type": "body",
+      "voiceText": "Mọi dữ liệu nằm một trăm phần trăm ngay trên trình duyệt của bạn. Lúc xuất ảnh chia sẻ lên mạng, công cụ còn tự ẩn tên miền thật và tên wifi cho an toàn.",
+      "templateData": {
+        "template": "stat-hero",
+        "value": "100% Local",
+        "label": "Chạy ngay trên trình duyệt",
+        "context": "Tự che domain & Wi-Fi khi xuất PNG/SVG"
+      }
+    },
+    {
+      "id": "body-4",
+      "type": "body",
+      "voiceText": "Dự án viết bằng Blazor, miễn phí theo giấy phép mở và tự cài được bằng Docker trên máy chủ tại nhà. Anh em chơi homelab nên lưu ngay!",
+      "templateData": {
+        "template": "callout",
+        "tag": "MÃ NGUỒN MỞ",
+        "statement": "Miễn phí 100% (MIT) — dùng online hoặc tự host bằng Docker trên NAS & Pi."
+      }
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "voiceText": "Theo dõi Minh ai ti để xem bản tin mới mỗi ngày.",
+      "templateData": {
+        "template": "outro",
+        "ctaTop": "Xem bản tin mới mỗi ngày",
+        "channelName": "MinhIT",
+        "source": "github.com"
+      }
+    }
+  ]
+}

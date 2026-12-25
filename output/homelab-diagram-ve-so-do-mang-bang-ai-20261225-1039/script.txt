@@ -1,0 +1,11 @@
+Vẽ sơ đồ mạng homelab giờ không cần kéo tay từng sợi dây nữa! Dự án mã nguồn mở này đã hút hơn ba nghìn tám trăm sao trên GitHub.
+
+Khác với mấy công cụ vẽ hộp và mũi tên thông thường, Homelab Diagram hiểu từng cổng switch, mạng vi len, máy ảo Proxmox và container. Cứ nối cổng là dây cáp tự định tuyến theo tốc độ mạng.
+
+Điểm ăn tiền nhất là kết nối trực tiếp với Claude Code qua máy chủ em xi pi. Bạn chỉ cần mô tả hệ thống, ây ai sẽ tự thêm thiết bị và đi dây ngay trên trình duyệt, sai thì hoàn tác một chạm.
+
+Mọi dữ liệu nằm một trăm phần trăm ngay trên trình duyệt của bạn. Lúc xuất ảnh chia sẻ lên mạng, công cụ còn tự ẩn tên miền thật và tên wifi cho an toàn.
+
+Dự án viết bằng Blazor, miễn phí theo giấy phép mở và tự cài được bằng Docker trên máy chủ tại nhà. Anh em chơi homelab nên lưu ngay!
+
+Theo dõi Minh ai ti để xem bản tin mới mỗi ngày.
