@@ -1,0 +1,11 @@
+Google vừa âm thầm tung kho kỹ năng ây ai chính chủ trên GitHub, hút hơn hai mươi bảy nghìn sao!
+
+Kho này gom tới hai trăm bốn mươi hai kỹ năng chuyên sâu cho trợ lý ây ai. Từ Google Cloud, Gemini, Genkit đến BigQuery, Firebase và Google Ads, mọi quy trình chuẩn hãng đều có sẵn.
+
+Trước đây, muốn nhờ ây ai cấu hình hạ tầng hay sửa lỗi, bạn phải tự nạp hàng trăm trang tài liệu. Giờ chỉ cần một dòng lệnh, trợ lý lập trình sẽ làm đúng chuẩn kỹ sư Google.
+
+Bộ kỹ năng này chạy mượt trên Claude Code, Codex lẫn Antigravity. Kho còn tích hợp sẵn plugin kèm máy chủ em xi pi, cho phép chọn cài từng kỹ năng và cập nhật tự động.
+
+Toàn bộ dự án miễn phí hoàn toàn theo giấy phép Apache hai chấm không, đã đạt hơn hai nghìn hai trăm lượt nhân bản. Dân lập trình nên lưu ngay!
+
+Theo dõi Minh ai ti để xem bản tin mới mỗi ngày.
