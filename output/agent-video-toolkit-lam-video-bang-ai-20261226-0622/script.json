@@ -1,0 +1,98 @@
+{
+  "version": "1.0",
+  "metadata": {
+    "title": "Agent Video Toolkit: Làm video bằng AI",
+    "source": {
+      "url": "https://github.com/digitalsamba/agent-video-toolkit",
+      "domain": "github.com",
+      "image": "https://raw.githubusercontent.com/digitalsamba/agent-video-toolkit/main/assets/readme-thumbs/blender-support.jpg"
+    },
+    "channel": "MinhIT"
+  },
+  "voice": {
+    "provider": "edge-tts",
+    "voiceId": "${VIETNAMESE_VOICEID}",
+    "speed": 1.0
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "voiceText": "Ra lệnh một câu cho trợ lý lập trình, nó tự dựng trọn gói cả video luôn! Dự án mã nguồn mở Agent Video Toolkit vừa vượt hơn ba nghìn một trăm sao trên GitHub.",
+      "templateData": {
+        "template": "hook",
+        "headline": "Agent Video Toolkit",
+        "subhead": "Dựng video bằng AI — 3.2K sao!",
+        "bgSrc": "$source.image",
+        "kenBurns": "zoom-in"
+      }
+    },
+    {
+      "id": "body-1",
+      "type": "body",
+      "voiceText": "Điểm gây sốc là chi phí cực rẻ nhờ chạy mô hình mã nguồn mở trên gờ pê u đám mây. Video giới thiệu dài chín mươi giây của chính dự án chỉ tốn không phẩy ba mươi ba đô la!",
+      "templateData": {
+        "template": "stat-hero",
+        "value": "$0.33",
+        "label": "Chi phí dựng video 90 giây",
+        "context": "Qwen3-TTS · FLUX.2 · ACE-Step · Remotion"
+      }
+    },
+    {
+      "id": "body-2",
+      "type": "body",
+      "voiceText": "Thay vì tự viết kịch bản, thu âm, tìm nhạc rồi cắt ghép hàng giờ, bạn chỉ cần gõ lệnh gạch chéo video. Trợ lý sẽ tự lo lời thoại, hình ảnh, phụ đề đến xuất tệp em pê bốn.",
+      "templateData": {
+        "template": "comparison",
+        "left": {
+          "label": "Dựng video thủ công",
+          "value": "Mất hàng giờ",
+          "color": "cyan"
+        },
+        "right": {
+          "label": "Agent Video Toolkit",
+          "value": "1 lệnh ra MP4",
+          "color": "purple",
+          "winner": true
+        }
+      }
+    },
+    {
+      "id": "body-3",
+      "type": "body",
+      "voiceText": "Công cụ chạy mượt trên Claude Code, Codex, Kiro, OpenCode và gọi được qua máy chủ em xi pi. Nó dựng được cả người dẫn ba đê bằng Blender lẫn nhân bản giọng nói ngoại tuyến trên máy Mac.",
+      "templateData": {
+        "template": "feature-list",
+        "title": "Đa nền tảng & dựng 3D tự động",
+        "bullets": [
+          "Hỗ trợ Claude Code, Codex, Kiro & MCP",
+          "Template sẵn: Demo, Release notes, Shorts",
+          "Dựng nhân vật 3D Blender từ 1 file JSON",
+          "Nhân bản giọng offline trên Apple Silicon"
+        ],
+        "icon": "spark"
+      }
+    },
+    {
+      "id": "body-4",
+      "type": "body",
+      "voiceText": "Dự án miễn phí theo giấy phép mở, ghép thêm gói miễn phí ba mươi đô la mỗi tháng của Modal là đủ dựng nhiều video. Cứ làm xong mẹo mới, trợ lý tự ghi lại để lần sau làm tốt hơn!",
+      "templateData": {
+        "template": "callout",
+        "tag": "MÃ NGUỒN MỞ",
+        "statement": "Miễn phí 100% (MIT) — tặng kèm $30/tháng trên Modal & tự học quy trình mới."
+      }
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "voiceText": "Theo dõi Minh ai ti để xem bản tin mới mỗi ngày.",
+      "templateData": {
+        "template": "outro",
+        "ctaTop": "Xem bản tin mới mỗi ngày",
+        "channelName": "MinhIT",
+        "source": "github.com"
+      }
+    }
+  ]
+}
